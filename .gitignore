@@ -1,0 +1,10 @@
+# Generated outputs
+dashboard.html
+results.json
+
+# Cached market data
+cache/
+
+# Python
+__pycache__/
+*.pyc
